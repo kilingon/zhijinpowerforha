@@ -4,6 +4,8 @@
 
 Custom integration for Bluetooth LE MPPT solar charge controllers that use the **ZhiJinPower** phone app (BLE name `ZJBE-<MAC>`, BL917-type, 12 V). Local, no cloud.
 
+<p align="center"><img src="docs/images/controller.png" alt="MPPT solar charge controller" width="400"></p>
+
 ## Features
 - Battery voltage, load current, charge current (unverified), temperature, total generation
 - **Load on/off switch**
@@ -19,6 +21,11 @@ Custom integration for Bluetooth LE MPPT solar charge controllers that use the *
 **HACS:** HACS → ⋮ → Custom repositories → add `https://github.com/kilingon/zhijinpowerforha` as *Integration* → install → restart Home Assistant.
 
 **Manual:** copy `custom_components/zhijin_mppt` into your `config/custom_components/` and restart.
+
+## Wiring
+<p align="center"><img src="docs/images/wiring.png" alt="System connection diagram" width="350"></p>
+
+Connect the battery first (1), then the solar panel (2), then the DC load (3). Check your controller's manual.
 
 ## Setup
 Settings → Devices & services → Add integration → *ZhiJinPower MPPT*.
