@@ -4,6 +4,8 @@
 
 **ZhiJinPower** uygulamasını kullanan Bluetooth LE MPPT solar şarj kontrolcüleri için özel entegrasyon (BLE adı `ZJBE-<MAC>`, BL917 tipi, 12 V). Yerel çalışır, bulut yok.
 
+<p align="center"><img src="docs/images/controller.png" alt="MPPT solar şarj kontrolcüsü" width="400"></p>
+
 ## Özellikler
 - Batarya voltajı, yük akımı, şarj akımı (doğrulanmadı), sıcaklık, toplam üretim
 - **Yük aç/kapa anahtarı**
@@ -19,6 +21,11 @@
 **HACS:** HACS → ⋮ → Özel depolar → `https://github.com/kilingon/zhijinpowerforha` adresini *Integration* olarak ekle → kur → Home Assistant'ı yeniden başlat.
 
 **Elle:** `custom_components/zhijin_mppt` klasörünü `config/custom_components/` içine kopyala ve yeniden başlat.
+
+## Bağlantı şeması
+<p align="center"><img src="docs/images/wiring.png" alt="Sistem bağlantı şeması" width="350"></p>
+
+Önce bataryayı (1), sonra güneş panelini (2), sonra DC yükü (3) bağlayın. Cihazınızın kılavuzunu kontrol edin.
 
 ## Ayarlama
 Ayarlar → Cihazlar ve hizmetler → Entegrasyon ekle → *ZhiJinPower MPPT*.
